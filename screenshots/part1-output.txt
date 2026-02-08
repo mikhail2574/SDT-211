@@ -1,0 +1,8 @@
+$ dart 1-dart-basics/1-funcs.dart
+sum(7, 5) = 12
+isUserActive(loginCount: 3, isBlocked: false) = true
+buildGreeting("Olha") = Hello, Olha from Unknown city!
+buildGreeting("Olha", "Lviv") = Hello, Olha from Lviv!
+Anonymous map result = [1, 4, 9, 16, 25]
+Anonymous forEach found even number: 2
+Anonymous forEach found even number: 4

@@ -1,0 +1,4 @@
+$ dart 1-dart-basics/3-enums.dart
+loading: Loading data... Please wait.
+success: Operation completed successfully.
+error: Something went wrong.

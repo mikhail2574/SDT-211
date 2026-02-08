@@ -1,0 +1,3 @@
+$ dart 1-dart-basics/4-mixins.dart
+[LOG] Data loaded from /users
+[LOG] Data saved to report.txt

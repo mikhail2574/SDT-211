@@ -1,0 +1,9 @@
+$ dart 1-dart-basics/5-null-safety.dart
+Non-nullable -> appName: Profile Manager, maxProfiles: 100
+Nullable -> optionalCity: null, optionalScore: 42
+City length with ?. -> null
+City label with ?? -> City is not set
+City after ??= -> Kyiv
+Full profile -> nickname: Misha, age: 28
+Empty profile -> nickname: N/A, age: -1
+Nickname with ! -> MISHA

@@ -1,0 +1,3 @@
+$ dart 1-dart-basics/2-classes.dart
+Employee: Iryna, Department: Quality Assurance
+Manager: Taras, Department: Engineering, Team size: 6
